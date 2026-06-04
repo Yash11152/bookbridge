@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Bridge - Buy & Sell Second Hand Books</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.png" alt="Book Bridge Logo">
+            </a>
+            <ul class="nav-links">
+                <li><a href="buy.html">Buy Books</a></li>
+                <li><a href="sell.html">Sell Books</a></li>
+                <li><a href="login.html" class="btn btn-secondary">Login</a></li>
+                <li><a href="register.html" class="btn">Get Started</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="hero" style="text-align: center; padding: 4rem 0;">
+            <h1 style="font-size: 3rem; margin-bottom: 1rem;">Give Books a Second Life</h1>
+            <p style="font-size: 1.5rem; color: wheat; margin-bottom: 3rem; font-weight: 500;">
+                Buy used books at low prices or sell your old books easily
+            </p>
+
+            <div class="hero-cards">
+                <a href="sell.html" class="action-card sell-card">
+                    <div class="card-content">
+                        <h2>Sell Your Book</h2>
+                        <p>Turn your old books into cash</p>
+                    </div>
+                </a>
+                <a href="buy.html" class="action-card buy-card">
+                    <div class="card-content">
+                        <h2>Buy Books</h2>
+                        <p>Find affordable books near you</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="features"
+            style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 4rem;">
+            <div style="background: white; padding: 2rem; border-radius: var(--radius); box-shadow: var(--shadow);">
+                <h3>Easy Selling</h3>
+                <p>List your old books in seconds and reach thousands of buyers.</p>
+            </div>
+            <div style="background: white; padding: 2rem; border-radius: var(--radius); box-shadow: var(--shadow);">
+                <h3>Great Deals</h3>
+                <p>Find hidden gems and textbooks at a fraction of the original price.</p>
+            </div>
+            <div style="background: white; padding: 2rem; border-radius: var(--radius); box-shadow: var(--shadow);">
+                <h3>Eco-Friendly</h3>
+                <p>Reduce waste by recycling knowledge within the community.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/storage.js"></script>
+    <script src="js/auth.js"></script>
+<footer class="main-footer"><div class="container"><p>&copy; 2026 Book Bridge. The best place to buy & sell books.</p><div class="footer-links"><a href="#">Privacy</a> &middot; <a href="#">Terms</a> &middot; <a href="#">Support</a></div></div></footer></body>
+
+</html>

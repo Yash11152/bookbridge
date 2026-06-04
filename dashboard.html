@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Book Bridge</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.png" alt="Book Bridge Logo">
+            </a>
+            <ul class="nav-links">
+                <li><a href="buy.html">Buy Books</a></li>
+                <li><a href="sell.html">Sell Books</a></li>
+                <li><a href="#" class="btn btn-secondary"
+                        onclick="storage.logout(); window.location.href='index.html'">Logout</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+            <h1>My Dashboard</h1>
+            <a href="sell.html" class="btn">List New Book</a>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 2rem;">
+            <div
+                style="background: white; padding: 2rem; border-radius: var(--radius); box-shadow: var(--shadow); align-self: start;">
+                <h3>My Profile</h3>
+                <div style="margin-top: 1rem;">
+                    <p style="margin-bottom: 0.5rem;"><strong>Name:</strong> <span id="userName">Loading...</span></p>
+                    <p style="margin-bottom: 0.5rem;"><strong>Email:</strong> <span id="userEmail">Loading...</span></p>
+                    <p><strong>Phone:</strong> <span id="userPhone">Loading...</span></p>
+                </div>
+            </div>
+
+            <div style="background: white; padding: 2rem; border-radius: var(--radius); box-shadow: var(--shadow);">
+                <h3>My Listings</h3>
+                <div id="myListings" style="margin-top: 1.5rem; display: flex; flex-direction: column; gap: 1rem;">
+                    <p style="color: var(--text-light);">Loading listings...</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/storage.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/books.js"></script>
+<footer class="main-footer"><div class="container"><p>&copy; 2026 Book Bridge. The best place to buy & sell books.</p><div class="footer-links"><a href="#">Privacy</a> &middot; <a href="#">Terms</a> &middot; <a href="#">Support</a></div></div></footer></body>
+
+</html>

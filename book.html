@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Details - Book Bridge</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <img src="assets/logo.png" alt="Book Bridge Logo">
+            </a>
+            <ul class="nav-links">
+                <li><a href="buy.html">Buy Books</a></li>
+                <li><a href="sell.html">Sell Books</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <a href="buy.html" style="display: inline-block; margin-bottom: 2rem;">&larr; Back to Browse</a>
+
+        <div
+            style="background: white; border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; display: flex; flex-direction: column; md:flex-row;">
+            <div
+                style="background-color: #f0f0f0; min-height: 400px; width: 100%; max-width: 500px; display: flex; align-items: center; justify-content: center;">
+                <img id="bookImage" src="" alt="Book Cover"
+                    style="width: 100%; height: 100%; object-fit: contain; max-height: 600px;">
+            </div>
+            <div style="padding: 2rem;">
+                <div style="margin-bottom: 0.5rem;">
+                    <span id="bookCategory"
+                        style="background: var(--secondary-color); color: white; padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.8rem; text-transform: uppercase; font-weight: bold;">Category</span>
+                </div>
+
+                <h1 id="bookTitle" style="margin-bottom: 0.5rem;">Loading Title...</h1>
+                <p id="bookAuthor" style="font-size: 1.2rem; color: var(--text-light); margin-bottom: 1.5rem;">by ...
+                </p>
+
+                <div style="margin-bottom: 2rem;">
+                    <span id="bookPrice"
+                        style="font-size: 2rem; font-weight: 700; color: var(--primary-color); margin-right: 1rem;">₹0.00</span>
+                    <span id="bookCondition"
+                        style="background: #eef2ff; color: var(--primary-color); padding: 0.4rem 0.8rem; border-radius: 20px; font-size: 0.9rem;">Condition</span>
+                </div>
+
+                <div style="margin-bottom: 2rem;">
+                    <h3>Description</h3>
+                    <p id="bookDescription" style="line-height: 1.8; color: var(--text-color);">Loading description...
+                    </p>
+                </div>
+
+                <div style="background: var(--background-color); padding: 1.5rem; border-radius: var(--radius);">
+                    <h3 style="margin-bottom: 1rem;">Seller Information</h3>
+                    <p><strong>Name:</strong> <span id="sellerName">...</span></p>
+                    <p><strong>Email:</strong> <a id="sellerEmail" href="#">...</a></p>
+                    <p><strong>Phone:</strong> <span id="sellerPhone">...</span></p>
+                    <button class="btn" style="margin-top: 1rem; width: 100%;"
+                        onclick="alert('In a real app, this would open a chat!')">Contact Seller</button>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <script src="js/storage.js"></script>
+    <script src="js/books.js"></script>
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2026 Book Bridge. The best place to buy & sell books.</p>
+            <div class="footer-links"><a href="#">Privacy</a> &middot; <a href="#">Terms</a> &middot; <a
+                    href="#">Support</a></div>
+        </div>
+    </footer>
+</body>
+
+</html>
